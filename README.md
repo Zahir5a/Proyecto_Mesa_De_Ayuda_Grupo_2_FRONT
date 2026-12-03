@@ -3,6 +3,14 @@
 Programación Web · Universidad de Lima · 2026-2 · Trabajo Final. El front consume su propia API REST
 ([Proyecto_Mesa_De_Ayuda_Grupo_2_API](https://github.com/Zahir5a/Proyecto_Mesa_De_Ayuda_Grupo_2_API)), que guarda todo en PostgreSQL.
 
+## Despliegue
+
+- Sitio web: https://proyecto-mesa-de-ayuda-grupo-2-fron.vercel.app
+- API: https://proyecto-mesa-de-ayuda-grupo-2-api.vercel.app
+- Base de datos: PostgreSQL en Neon
+
+Cuenta de prueba de supervisor: `lmendoza@ulima.edu.pe` / `Ulima2026`.
+
 Aplicación en React (Vite) con las historias del enunciado: cuenta y acceso, catálogo de servicios, registro y
 seguimiento de tickets, cola y asignación, atención y cierre, y encuesta de satisfacción.
 
